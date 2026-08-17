@@ -1,26 +1,27 @@
 {
-  "name": "codeassist",
-  "version": "1.0.0",
-  "description": "A passionate Discord bot that assists with coding-related tasks.",
-  "author": {
-    "name": "nyxcoding"
-  },
-  "scripts": {
-    "start": "node index.js",
-    "typecheck": "tsc --noEmit"
-  },
-  "engines": {
-    "node": ">=24.0.0"
-  },
-  "dependencies": {
-    "@tryforge/forge.db": "^2.1.1",
-    "@tryforge/forgescript": "^2.6.0",
-    "better-sqlite3": "^12.11.1"
-  },
-  "overrides": {
-    "undici": "^6.27.0"
-  },
-  "allowScripts": {
-    "better-sqlite3@12.11.1": true
-  }
+	"name": "codeassist",
+	"version": "1.0.0",
+	"description": "A passionate Discord bot that assists with coding-related tasks.",
+	"author": {
+		"name": "nyxcoding"
+	},
+	"scripts": {
+		"start": "node index.js"
+	},
+	"engines": {
+		"node": ">=24.0.0"
+	},
+	"dependencies": {
+		"@tryforge/forge.db": "github:tryforge/forgedb#dev",
+		"@tryforge/forgescript": "github:tryforge/forgescript#dev",
+		"better-sqlite3": "^13.0.3"
+	},
+	"devDependencies": {
+		"@types/better-sqlite3": "^9.6.0",
+		"@types/node": "^26.2.0"
+	},
+	"overrides": {
+		"undici": "^6.28.0",
+		"brace-expansion": "5.0.9"
+	}
 }

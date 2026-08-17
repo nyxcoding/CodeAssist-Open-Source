@@ -26,7 +26,7 @@ const commands = {
         ]
     },
     code: `
-        $if[$option[type]==print;$codeBlock[
+    $if[$option[type]==print;$codeBlock[
 # ===== NORMAL =====
 print("Hello!")
 print('Hello again!')
@@ -37,18 +37,19 @@ print(varname)
 # ===== WITH LISTS =====
 print(len(listname))
 ;python]
- $callFunction[getGlobals;python]
-        ;]
+    $callFunction[getGlobals;python]
+    ;]
 
-        $if[$option[type]==variables;
-        $codeBlock[
+    $if[$option[type]==variables;
+    $codeBlock[
 varName = 10
 varname = "Hello!"
 varName = True
 ;python]
- $callFunction[getGlobals;python]
-        ]
-        $if[$option[type]==loops;$codeBlock[
+    $callFunction[getGlobals;python]
+    ]
+        
+    $if[$option[type]==loops;$codeBlock[
 # ===== FOR =====
 for i in intList:
 # Insert action
@@ -57,8 +58,8 @@ for i in intList:
 while 1 > 10:
 # Insert action
 ;python]
-        $callFunction[getGlobals;python]
-        ]
+    $callFunction[getGlobals;python]
+    ]
     `,
 };
 

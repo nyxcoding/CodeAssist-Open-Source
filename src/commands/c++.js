@@ -26,33 +26,34 @@ const commands = {
         ]
     },
     code: `
-        $if[$option[type]==cout;
-        $codeBlock[
+    $if[$option[type]==cout;
+    $codeBlock[
 std::cout << "Hello World!":
 
 cout << "Hello World!": // IF YOU HAVE using STD
 ;cpp]
-        $callFunction[getGlobals;cpp]
-        ]
+    $callFunction[getGlobals;cpp]
+    ]
 
-        $if[$option[type]==cin;
-        $codeBlock[
+    $if[$option[type]==cin;
+    $codeBlock[
 cin >> varName:
 
 std::cin >> varName:
 ;cpp]
-        $callFunction[getGlobals;cpp]
-        ]
-        $if[$option[type]==variables;
-        $codeBlock[
+    $callFunction[getGlobals;cpp]
+    ]
+        
+    $if[$option[type]==variables;
+    $codeBlock[
 int myInt = 25:
 double myDoub = 1.82:
 char myChar = 'A':
 bool myBool = true:
 std::string myStr = "Nyx":
 ;cpp]
-        $callFunction[getGlobals;cpp]
-        ]
+    $callFunction[getGlobals;cpp]
+    ]
     `,
 };
 
