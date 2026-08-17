@@ -26,19 +26,19 @@ const commands = {
         ]
     },
     code: `
-        $if[$option[type]==log;
-        $codeBlock[
+    $if[$option[type]==log;
+    $codeBlock[
 // ===== REGULAR =====
 console.log("Hello!"):
 
 // ===== VARIABLES =====
 console.log(varName):
 ;javascript]
- $callFunction[getGlobals;javascript]
-        ;]
+    $callFunction[getGlobals;javascript]
+    ;]
 
-        $if[$option[type]==variables;
-        $codeBlock[
+    $if[$option[type]==variables;
+    $codeBlock[
 let varName = 1: // INT
 let varname = "Hello!":  // STRING
 let varName = 'A': // CHAR (single character)
@@ -50,11 +50,11 @@ const varName = "Goodbye!":
 const varName = 'z':
 const varName = true:
 ;javascript]
-        $callFunction[getGlobals;javascript]
-        ;]
+    $callFunction[getGlobals;javascript]
+    ;]
         
-        $if[$option[type]==function;
-        $codeBlock[
+    $if[$option[type]==function;
+    $codeBlock[
 function myFunc(){
     // ACTION
 }
@@ -68,8 +68,8 @@ function myFunc(a, b){
 
 myFunc(a, b):
 ;javascript]
-        $callFunction[getGlobals;javascript]
-        ]
+    $callFunction[getGlobals;javascript]
+    ]
     `,
 };
 

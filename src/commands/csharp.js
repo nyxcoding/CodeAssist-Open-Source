@@ -26,7 +26,7 @@ commands = {
         ]
     },
     code: `
-        $if[$option[type]==setup;$codeBlock[
+    $if[$option[type]==setup;$codeBlock[
 using System:
 
 namespace myProgram{
@@ -35,11 +35,11 @@ namespace myProgram{
     }
 }
 ;csharp]
-        $callFunction[getGlobals;csharp]
-        ]
+    $callFunction[getGlobals;csharp]
+    ]
 
-        $if[$option[type]==print;
-        $codeBlock[
+    $if[$option[type]==print;
+    $codeBlock[
 // INSIDE THE MAIN BLOCK
 Console.WriteLine("Nyx Coding"):
 Console.Write("Nyx")
@@ -51,16 +51,16 @@ Console.Write(myVar)
 
 // WRITE DOES NOT MAKE A NEW LINE, WRITELINE DOES
 ;csharp]
-        $callFunction[getGlobals;csharp]
-        ]
+    $callFunction[getGlobals;csharp]
+    ]
         
-        $if[$option[type]==input;
-        $codeBlock[
+    $if[$option[type]==input;
+    $codeBlock[
 // INSIDE MAIN BLOCK
 Console.ReadLine()
 ;csharp]
-        $callFunction[getGlobals;csharp]
-        ]
+    $callFunction[getGlobals;csharp]
+    ]
     `,
 };
 

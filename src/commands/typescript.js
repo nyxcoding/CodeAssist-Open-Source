@@ -26,19 +26,19 @@ const commands = {
         ]
     },
     code: `
-        $if[$option[type]==log;
-        $codeBlock[
+    $if[$option[type]==log;
+    $codeBlock[
 console.log("Ariel Aram"):
 console.log('A'):
 
 // ===== VARIABLES =====
 console.log(varName):
 ;typescript]
-        $callFunction[getGlobals;typescript]
-        ]
+    $callFunction[getGlobals;typescript]
+    ]
         
-        $if[$option[type]==variables;
-        $codeBlock[
+    $if[$option[type]==variables;
+    $codeBlock[
 let varName: number = 0: // INT
 let varName: string = "Ariel Aram": // STRING
 let varName: char = 'A': // CHAR
@@ -50,19 +50,19 @@ const varName: string = "Nationdex":
 const varName: char = 'A':
 const varname: bool =  true:
 ;typescript]
- $callFunction[getGlobals;typescript]
-        ]
+    $callFunction[getGlobals;typescript]
+    ]
 
-        $if[$option[type]==custom-typing;
-        $codeBlock[
+    $if[$option[type]==custom-typing;
+    $codeBlock[
 type myType = "Ariel" | "Aram":
 
 example: myType = "Aram"
 logCommand(example)
 // You are NOT getting log and variables in this one. Therefore, replace the stuff.
 ;typescript]
-        $callFunction[getGlobals;typescript]
-        ]
+    $callFunction[getGlobals;typescript]
+    ]
     `,
 };
 
