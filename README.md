@@ -26,11 +26,7 @@ If you want the complicated route, its difficult.
 
 - Then in the file name you begin in, just do run.
 
-Really simple, I know! If you are having any issues on the code, just run typecheck solutions.
-
-```bash
-npm run typecheck
-```
+Really simple, I know!
 
 To add a command, create a new file in `src/commands` and enter the command code inside
 The command code should look like this:
