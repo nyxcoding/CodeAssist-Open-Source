@@ -45,6 +45,4 @@ commands = {
 module.exports = commands;
 ```
 
-Happy coding!
-
-Check botforge docs for help on making the code!
+Happy coding! [Check BotForge docs](https://docs.botforge.org/) for help on making the code!
